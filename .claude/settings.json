@@ -1,0 +1,9 @@
+{
+  "enabledPlugins": {
+    "andrej-karpathy-skills@karpathy-skills": false,
+    "watch@claude-video": false,
+    "superpowers@claude-plugins-official": false,
+    "understand-anything@understand-anything": false,
+    "agentmemory@agentmemory": false
+  }
+}
